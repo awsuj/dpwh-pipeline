@@ -1,0 +1,19 @@
+{
+  "name": "mco2",
+  "version": "1.0.0",
+  "description": "",
+  "license": "ISC",
+  "author": "Joshua Calibo",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "csv-parser": "^3.2.0",
+    "dayjs": "^1.11.19",
+    "fast-csv": "^5.0.5",
+    "inquirer": "^8.2.7",
+    "lodash": "^4.17.21"
+  }
+}
