@@ -1,3 +1,9 @@
+/********************
+Last names: Calibo, Panlilio, Nono, So
+Language: JavaScript
+Paradigm(s): Multi-paradigm (Imperative/Procedural, Functional, Event-Driven)
+********************/
+
 import fs from "fs";
 import csv from "csv-parser";
 import { writeToStream } from "fast-csv";
